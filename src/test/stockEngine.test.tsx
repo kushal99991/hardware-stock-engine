@@ -4,7 +4,7 @@ import userEvent from '@testing-library/user-event'
 import App from '../App'
 import { applyCheckout, computeTotals, createInitialState } from '../storage/localStore'
 
-describe('Hardware POS v1 Store & UI', () => {
+describe('Hardware Stock Engine Store & UI', () => {
   it('computes subtotal, discount, surcharge, and deducts stock on checkout', () => {
     const state = createInitialState()
     const item = state.products[0] // Hex Bolt M8 Stainless, ₹12.50, stock 240

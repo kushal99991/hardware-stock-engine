@@ -1,1 +1,0 @@
-{"root":["./src/app.tsx","./src/main.tsx","./src/components/backofficescreen.tsx","./src/components/cashierscreen.tsx","./src/data/samplecatalog.ts","./src/storage/localstore.ts","./src/test/posstore.test.tsx","./src/test/setup.ts","./src/types/warehouse.ts"],"version":"5.9.3"}

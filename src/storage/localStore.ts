@@ -1,7 +1,7 @@
 import { SAMPLE_PRODUCTS } from '../data/sampleCatalog'
 import type { CartLine, HeldCart, Product, SaleRecord, WarehouseState } from '../types/warehouse'
 
-const STORAGE_KEY = 'hardware_pos_v1_state'
+const STORAGE_KEY = 'hardware_stock_engine_v1_state'
 
 export function createInitialState(): WarehouseState {
   return {

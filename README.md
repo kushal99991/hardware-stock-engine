@@ -1,6 +1,6 @@
 # Hardware Stock Engine
 
-An offline, browser-only hardware warehouse POS and inventory web app built with React and TypeScript using sample/made-up product data.
+An offline, browser-only hardware warehouse stock and checkout web app built with React and TypeScript using sample/made-up product data.
 
 ## Current Features (v1)
 - **Cashier Register Screen**: Category tabs (`Fasteners`, `Power Tools`, `Plumbing`, `Paint & Finishes`), search filter, cart drawer, discount/surcharge inputs, Hold/Resume carts, and checkout.
