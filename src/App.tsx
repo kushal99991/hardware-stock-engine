@@ -61,7 +61,7 @@ export default function App() {
     <div className="shell">
       <header className="header">
         <div className="brand">
-          <h1>Hardware Warehouse POS &amp; Inventory (v1)</h1>
+          <h1>Hardware Stock Engine</h1>
           <p>Offline browser-only v1 starter • MIT License • Sample data only</p>
         </div>
 
